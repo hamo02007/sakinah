@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سَكينة</string>
+    <string name="ch_adhan">الأذان</string>
+    <string name="ch_pre">قبل الأذان</string>
+    <string name="ch_dhikr">ذكر</string>
+    <string name="ch_salawat">الصلاة على النبي ﷺ</string>
+    <string name="ch_wird">الورد</string>
+    <string name="ch_player">التشغيل</string>
+    <string name="w_ayah_desc">آية بتتغيّر كل فترة تختارها (أقل مدة 15 دقيقة)</string>
+    <string name="w_prayer_desc">الصلاة الجاية والوقت الباقي</string>
+    <string name="w_wird_desc">تقدّم ورد القراءة والحفظ</string>
+    <string name="w_dhikr_desc">ذكر وزرار عدّ</string>
+    <string name="w_times_desc">مواقيت اليوم</string>
+</resources>

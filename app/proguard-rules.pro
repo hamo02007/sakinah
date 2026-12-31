@@ -1,0 +1,5 @@
+-keep class com.sakina.app.widget.** { *; }
+-keep class com.sakina.app.alarm.** { *; }
+-keep class com.sakina.app.reminder.** { *; }
+-keep class com.sakina.app.player.** { *; }
+-dontwarn org.jetbrains.annotations.**

@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" data-theme="dark" data-tier="balanced"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سكينة — معاينة الواجهة</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--font:"IBM Plex Sans Arabic","Inter",Tahoma,sans-serif;--quran:"Amiri Quran","KFGQPC Uthmanic Script HAFS","Amiri","Noto Naskh Arabic","IBM Plex Sans Arabic",Tahoma,serif;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;
+--r-sm:10px;--r-md:14px;--r-lg:20px;--r-xl:28px;--r-pill:9999px;--tab-h:60px;--tab-off:28px;--safe-top:32px;--safe-bottom:24px;
+--e-push:cubic-bezier(0.32,0.72,0,1);--e-sheet:cubic-bezier(0.22,1,0.36,1);--e-press:cubic-bezier(0.2,0,0,1)}
+[data-theme="dark"]{--canvas:#000;--orb1:rgba(212,175,55,0.06);--orb2:rgba(38,150,118,0.075);
+--t1:#FFF;--tbody:rgba(255,255,255,0.92);--t2:rgba(235,235,245,0.68);--t3:rgba(235,235,245,0.52);--t4:rgba(235,235,245,0.28);
+--accent:#D4AF37;--accent-text:#E3C152;--accent-soft:rgba(212,175,55,0.14);--accent-soft-b:rgba(212,175,55,0.32);--on-accent:#0A0A0C;--btn-grad:linear-gradient(180deg,#E0BF50,#D4AF37);
+--div:rgba(255,255,255,0.08);--div-strong:rgba(255,255,255,0.14);--focus:rgba(212,175,55,0.65);
+--z1:rgba(255,255,255,0.05);--z1-b:rgba(255,255,255,0.09);
+--z2:linear-gradient(180deg,rgba(30,30,36,0.84),rgba(20,20,24,0.86));--z2-live:rgba(26,26,30,0.54);--rim-t:rgba(255,255,255,0.16);--rim-b:rgba(255,255,255,0.04);
+--z2-sh:inset 0 1px 0 rgba(255,255,255,0.10),0 1px 3px rgba(0,0,0,0.32),0 8px 28px rgba(0,0,0,0.36);
+--z3:linear-gradient(180deg,rgba(30,30,36,0.74),rgba(18,18,22,0.80));--z3-sh:inset 0 1px 0 rgba(255,255,255,0.14),0 2px 8px rgba(0,0,0,0.40),0 14px 40px rgba(0,0,0,0.52);
+--z4:rgba(24,24,28,0.88);--z4-sh:inset 0 1px 0 rgba(255,255,255,0.18),0 4px 12px rgba(0,0,0,0.45),0 24px 64px rgba(0,0,0,0.65);--scrim:rgba(0,0,0,0.56);--z5:rgba(18,18,22,0.92);
+--pill-on:rgba(255,255,255,0.12);--track:rgba(255,255,255,0.10);--toggle-off:rgba(120,120,128,0.34);
+--succ-t:#32D74B;--succ-soft:rgba(48,209,88,0.14);--succ-b:rgba(48,209,88,0.30);--warn:#FFD60A;--warn-soft:rgba(255,214,10,0.14);--warn-b:rgba(255,214,10,0.30);--dest-t:#FF6961;
+--c-gold:#D4AF37;--c-teal:#40C8E0;--c-emerald:#30D158;--c-indigo:#7D7AFF;--c-coral:#FF7A6B;--c-silver:#8E9BB0;
+--edge:inset 0 0 0 1px rgba(255,255,255,0.10);--wall:linear-gradient(160deg,#0F2A26 0%,#1C1A2E 55%,#2A1E10 100%)}
+[data-theme="light"]{--canvas:#F2F2F7;--orb1:rgba(180,145,45,0.045);--orb2:rgba(30,130,100,0.05);
+--t1:#0A0A0D;--tbody:#1C1C1E;--t2:rgba(60,60,67,0.86);--t3:rgba(60,60,67,0.76);--t4:rgba(60,60,67,0.30);
+--accent:#8E6E14;--accent-text:#7E610E;--accent-soft:rgba(142,110,20,0.10);--accent-soft-b:rgba(142,110,20,0.26);--on-accent:#FFF;--btn-grad:linear-gradient(180deg,#9C7B1C,#8E6E14);
+--div:rgba(60,60,67,0.12);--div-strong:rgba(60,60,67,0.20);--focus:rgba(142,110,20,0.50);
+--z1:rgba(118,118,128,0.10);--z1-b:rgba(15,23,42,0.08);
+--z2:rgba(255,255,255,0.93);--z2-live:rgba(255,255,255,0.70);--rim-t:rgba(255,255,255,0.95);--rim-b:rgba(15,23,42,0.06);
+--z2-sh:inset 0 1px 0 rgba(255,255,255,0.92),0 1px 2px rgba(15,23,42,0.04),0 8px 24px rgba(15,23,42,0.065);
+--z3:rgba(248,248,252,0.82);--z3-sh:inset 0 1px 0 rgba(255,255,255,0.95),0 2px 6px rgba(15,23,42,0.05),0 12px 32px rgba(15,23,42,0.10);
+--z4:rgba(255,255,255,0.92);--z4-sh:inset 0 1px 0 #fff,0 4px 10px rgba(15,23,42,0.06),0 24px 60px rgba(15,23,42,0.16);--scrim:rgba(15,23,42,0.24);--z5:rgba(255,255,255,0.95);
+--pill-on:rgba(255,255,255,0.92);--track:rgba(118,118,128,0.14);--toggle-off:rgba(120,120,128,0.18);
+--succ-t:#1E7533;--succ-soft:rgba(36,138,61,0.10);--succ-b:rgba(36,138,61,0.24);--warn:#9E4500;--warn-soft:rgba(178,80,0,0.10);--warn-b:rgba(178,80,0,0.24);--dest-t:#C40014;
+--c-gold:#8E6E14;--c-teal:#00829A;--c-emerald:#248A3D;--c-indigo:#5856D6;--c-coral:#C94132;--c-silver:#596678;
+--edge:inset 0 0 0 1px rgba(15,23,42,0.07);--wall:linear-gradient(160deg,#DCEDE6 0%,#E8E4F2 55%,#F3E7D2 100%)}
+[data-tier="lite"][data-theme="dark"]{--z2:#131317;--z2-live:#131317;--z3:rgba(22,22,27,0.96);--z4:rgba(28,28,34,0.98);--z5:#202026;--z1:#1A1A1F;--scrim:rgba(0,0,0,0.68);--rim-t:rgba(255,255,255,0.10);--rim-b:rgba(255,255,255,0.10);--z2-sh:none;--orb1:transparent;--orb2:transparent}
+[data-tier="lite"][data-theme="light"]{--z2:#FFF;--z2-live:#FFF;--z3:rgba(248,248,250,0.96);--z4:rgba(255,255,255,0.99);--z5:#FFF;--z1:#E8E8EE;--scrim:rgba(15,23,42,0.32);--rim-t:rgba(15,23,42,0.07);--rim-b:rgba(15,23,42,0.07);--z2-sh:0 2px 8px rgba(15,23,42,0.05);--orb1:transparent;--orb2:transparent}
+/* page themes for mushaf */
+[data-page="night"]{--page:#0B0B0D;--ink:rgba(255,255,255,0.92);--ink2:rgba(235,235,245,0.60);--mark:#E3C152;--frame:rgba(212,175,55,0.28)}
+[data-page="paper"]{--page:#F7F1E3;--ink:#1F1B14;--ink2:rgba(60,50,30,0.70);--mark:#7E610E;--frame:rgba(142,110,20,0.30)}
+[data-page="white"]{--page:#FFFFFF;--ink:#111114;--ink2:rgba(60,60,67,0.76);--mark:#7E610E;--frame:rgba(142,110,20,0.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);color:var(--t1);background:var(--canvas);letter-spacing:0;-webkit-font-smoothing:antialiased}
+[data-theme="dark"] body{background:#070709}
+bdi,.num{font-variant-numeric:tabular-nums lining-nums;font-family:"Inter",var(--font)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.page-head{position:sticky;top:0;z-index:100;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:12px 32px;background:var(--z3);border-block-end:1px solid var(--div);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}
+.page-head h1{font-size:17px;font-weight:600}.page-head p{font-size:13px;color:var(--t3)}
+.ctrls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cl{font-size:12px;color:var(--t3);font-weight:500}
+.gallery{display:flex;flex-wrap:wrap;gap:32px 24px;justify-content:center;padding:32px 24px 64px}
+.fw{display:flex;flex-direction:column;gap:12px;align-items:center}
+.cap{font-size:13px;color:var(--t2);max-width:390px;text-align:center;line-height:20px}.cap b{color:var(--t1)}
+.phone{position:relative;width:390px;height:844px;border-radius:44px;overflow:hidden;background:var(--canvas);box-shadow:0 0 0 10px #1C1C20,0 0 0 11px rgba(255,255,255,0.08),0 30px 80px rgba(0,0,0,0.5);isolation:isolate}
+[data-theme="light"] .phone{box-shadow:0 0 0 10px #D9D9DE,0 30px 70px rgba(15,23,42,0.18)}
+.orbs{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 38% at 0% 0%,var(--orb1),transparent 70%),radial-gradient(60% 40% at 100% 100%,var(--orb2),transparent 70%)}
+[data-tier="balanced"] .orbs{background:radial-gradient(70% 40% at 100% 0%,var(--orb2),transparent 70%)}
+.status{position:absolute;inset-inline:0;top:0;height:var(--safe-top);display:flex;align-items:center;justify-content:space-between;padding-inline:20px;font-size:12px;font-weight:600;z-index:70}
+.gesture{position:absolute;bottom:8px;inset-inline:0;margin:auto;width:108px;height:4px;border-radius:9px;background:var(--t1);opacity:.5;z-index:80}
+.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding-top:var(--safe-top);padding-bottom:112px;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.scroll.nt{padding-bottom:110px}
+.rim{position:relative}.rim::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(180deg,var(--rim-t),var(--rim-b));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card{background:var(--z2);border-radius:var(--r-lg);box-shadow:var(--z2-sh)}
+.hero{background:var(--z2);border-radius:var(--r-xl);box-shadow:var(--z2-sh);padding:20px}
+[data-tier="high"] .hero{background:var(--z2-live);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%)}
+.z3{background:var(--z3);box-shadow:var(--z3-sh)}
+[data-tier="high"] .z3{backdrop-filter:blur(32px) saturate(175%);-webkit-backdrop-filter:blur(32px) saturate(175%)}
+[data-tier="balanced"] .z3{backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}
+.nav{position:absolute;top:0;inset-inline:0;z-index:30;padding-top:var(--safe-top)}
+.nav-bg{position:absolute;inset:0;opacity:0;border-block-end:1px solid var(--div)}.nav.inline .nav-bg{opacity:1}
+.nav-row{position:relative;height:44px;display:flex;align-items:center;justify-content:space-between;padding-inline:8px}
+.nt-title{position:absolute;inset-inline:72px;text-align:center;font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none}.nav.inline .nt-title{opacity:1}
+.large{padding:44px 16px 0}.eyebrow{font-size:12px;font-weight:500;color:var(--t3);margin-bottom:4px}.large h2{font-size:34px;line-height:46px;font-weight:700}
+.ib{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}.ib svg{width:22px;height:22px}
+.avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:600;background:linear-gradient(180deg,#2C2C32,#1C1C20);color:#fff;box-shadow:var(--edge)}
+.t2x{font-size:22px;line-height:32px;font-weight:700}.t3x{font-size:20px;line-height:29px;font-weight:600}.hd{font-size:17px;line-height:26px;font-weight:600}
+.sub{font-size:14px;line-height:22px;color:var(--t2)}.ft{font-size:13px;line-height:20px;color:var(--t2)}.cp{font-size:12px;line-height:18px;font-weight:500;color:var(--t3)}
+.disp{font-size:44px;line-height:1.05;font-weight:700;font-family:"Inter",var(--font);font-variant-numeric:tabular-nums}
+.pad{padding-inline:16px}
+.sec{display:flex;justify-content:space-between;align-items:baseline;padding-inline:16px;margin:24px 0 8px}.sec h3{font-size:13px;font-weight:600;color:var(--t2)}
+.ghost{font-size:13px;font-weight:600;color:var(--accent-text);min-height:44px;display:inline-flex;align-items:center;padding-inline:8px}
+.group{margin-inline:16px;overflow:hidden}
+.row{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 16px;cursor:pointer}.row.two{min-height:68px}
+.row+.row::before{content:"";position:absolute;top:0;inset-inline-start:60px;inset-inline-end:0;height:1px;background:var(--div);transform:scaleY(.5)}
+.row.ni+.row.ni::before{inset-inline-start:16px}
+.row .g{flex:1;min-width:0}.row .tt{font-size:16px;line-height:24px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .ss{font-size:13px;line-height:20px;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .v{font-size:14px;color:var(--t2)}
+.chev{width:16px;height:16px;color:var(--t3);flex:none}
+.bd{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:none}.bd svg{width:18px;height:18px}.bd.lg{width:44px;height:44px;border-radius:12px}.bd.lg svg{width:22px;height:22px}
+.b-gold{background:rgba(212,175,55,0.16);color:var(--c-gold);box-shadow:inset 0 0 0 1px rgba(212,175,55,0.28)}
+.b-teal{background:rgba(64,200,224,0.15);color:var(--c-teal);box-shadow:inset 0 0 0 1px rgba(64,200,224,0.28)}
+.b-em{background:rgba(48,209,88,0.14);color:var(--c-emerald);box-shadow:inset 0 0 0 1px rgba(48,209,88,0.28)}
+.b-ind{background:rgba(125,122,255,0.15);color:var(--c-indigo);box-shadow:inset 0 0 0 1px rgba(125,122,255,0.28)}
+.b-cor{background:rgba(255,122,107,0.15);color:var(--c-coral);box-shadow:inset 0 0 0 1px rgba(255,122,107,0.28)}
+.b-sil{background:rgba(142,155,176,0.16);color:var(--c-silver);box-shadow:inset 0 0 0 1px rgba(142,155,176,0.28)}
+[data-theme="light"] .bd{box-shadow:none}
+.pill{display:inline-flex;align-items:center;gap:6px;height:24px;padding-inline:10px;border-radius:9px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill.acc{background:var(--accent-soft);color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-soft-b)}.pill.ok{background:var(--succ-soft);color:var(--succ-t);box-shadow:inset 0 0 0 1px var(--succ-b)}.pill.neu{background:var(--z1);color:var(--t2);box-shadow:inset 0 0 0 1px var(--z1-b)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding-inline:24px;border-radius:var(--r-md);font-size:17px;font-weight:600;white-space:nowrap;transition:transform 140ms var(--e-press)}.btn:active{transform:scale(.965)}.btn svg{width:20px;height:20px}
+.btn.pr{background:var(--btn-grad);color:var(--on-accent);box-shadow:inset 0 1px 0 rgba(255,255,255,0.40),0 2px 6px rgba(0,0,0,0.35),0 8px 22px rgba(212,175,55,0.18)}
+[data-theme="light"] .btn.pr{box-shadow:inset 0 1px 0 rgba(255,255,255,0.25),0 2px 6px rgba(15,23,42,0.12)}
+.btn.sc{background:rgba(255,255,255,0.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,0.14)}[data-theme="light"] .btn.sc{background:rgba(255,255,255,0.82);box-shadow:inset 0 0 0 1px rgba(15,23,42,0.09)}
+.btn.so{background:var(--accent-soft);color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-soft-b)}
+.btn.rg{height:44px;font-size:15px;padding-inline:18px}.btn.cm{height:36px;font-size:13px;padding-inline:14px;border-radius:10px}.btn.fl{width:100%}
+.seg{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;height:38px;padding:3px;border-radius:9px;background:var(--z1);border:1px solid var(--z1-b)}
+.seg-i{position:absolute;top:3px;bottom:3px;border-radius:7px;background:var(--pill-on);box-shadow:inset 0 1px 0 rgba(255,255,255,0.16),0 2px 6px rgba(0,0,0,0.32);transition:transform 260ms var(--e-push)}
+[data-theme="light"] .seg-i{background:#fff;box-shadow:0 2px 6px rgba(15,23,42,0.10)}
+.seg button{position:relative;z-index:1;font-size:14px;font-weight:500;color:var(--t2)}.seg button[aria-selected="true"]{color:var(--t1);font-weight:600}
+.tg{width:51px;height:31px;border-radius:99px;background:var(--toggle-off);position:relative;flex:none;transition:background 200ms}
+.tg::after{content:"";position:absolute;top:2px;inset-inline-start:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.22);transition:transform 260ms var(--e-push)}
+.tg[aria-checked="true"]{background:var(--accent)}.tg[aria-checked="true"]::after{transform:translateX(-20px)}
+.bar{height:6px;border-radius:9px;background:var(--track);overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:inherit}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-inline:16px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding-inline:14px;border-radius:99px;font-size:13px;font-weight:500;background:var(--z1);color:var(--t2);box-shadow:inset 0 0 0 1px var(--z1-b)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-soft-b);font-weight:600}
+.tabbar{position:absolute;z-index:35;inset-inline:16px;bottom:var(--tab-off);height:60px;border-radius:99px;padding:6px;display:grid;grid-template-columns:repeat(5,1fr)}
+.tab-i{position:absolute;top:6px;bottom:6px;width:calc((100% - 12px)/5);inset-inline-start:6px;border-radius:99px;background:var(--pill-on);box-shadow:inset 0 1px 0 rgba(255,255,255,0.16);transition:transform 260ms var(--e-push)}
+.tab{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--t2);font-size:10px;font-weight:500}
+.tab svg{width:22px;height:22px}.tab .f{fill:none}.tab[aria-current="page"]{color:var(--accent-text);font-weight:600}.tab[aria-current="page"] .f{fill:currentColor;fill-opacity:.9}
+.ring{position:relative;flex:none}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}.ring .lb{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.sheet{position:absolute;inset-inline:0;bottom:0;z-index:45;border-radius:28px 28px 0 0;background:var(--z4);box-shadow:var(--z4-sh);padding:8px 16px calc(var(--safe-bottom) + 16px)}
+[data-tier="high"] .sheet{backdrop-filter:blur(40px) saturate(185%);-webkit-backdrop-filter:blur(40px) saturate(185%)}[data-tier="balanced"] .sheet{backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%)}
+.grab{width:36px;height:5px;border-radius:9px;background:rgba(255,255,255,0.28);margin:0 auto 12px}[data-theme="light"] .grab{background:rgba(60,60,67,0.24)}
+.inner{background:rgba(255,255,255,0.06);border-radius:var(--r-lg)}[data-theme="light"] .inner{background:rgba(118,118,128,0.08)}
+.scrim{position:absolute;inset:0;z-index:40;background:var(--scrim)}
+.mini{position:absolute;z-index:34;inset-inline:16px;bottom:calc(var(--tab-off) + 68px);height:56px;border-radius:18px;display:flex;align-items:center;gap:12px;padding-inline:8px 12px}
+.play{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--btn-grad);color:var(--on-accent)}.play svg{width:18px;height:18px}
+.eq{display:flex;gap:2px;align-items:flex-end;height:14px}.eq i{width:3px;background:var(--accent);border-radius:2px;animation:eq 1s ease-in-out infinite}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+/* Quran */
+.mushaf{position:absolute;inset:0;background:var(--page);color:var(--ink)}
+.qpage{padding:72px 20px 0;height:100%;overflow:hidden}
+.sura-band{height:44px;border-radius:12px;display:grid;place-items:center;font-family:var(--quran);font-size:22px;color:var(--mark);box-shadow:inset 0 0 0 1px var(--frame);margin-bottom:12px}
+.basm{text-align:center;font-family:var(--quran);font-size:24px;line-height:48px;margin-bottom:6px}
+.qtext{font-family:var(--quran);font-size:24px;line-height:2.15;text-align:justify;text-align-last:center}
+.am{display:inline-block;color:var(--mark);font-family:var(--quran);margin-inline:4px;white-space:nowrap}
+.hl{background:rgba(212,175,55,0.18);border-radius:6px;box-shadow:0 0 0 3px rgba(212,175,55,0.18)}
+.hide-ink{color:transparent;text-shadow:none;background:repeating-linear-gradient(0deg,transparent 0 30px,var(--frame) 30px 31px);border-radius:4px}
+.reader-chrome{transition:opacity 200ms,transform 200ms}
+.qfoot{position:absolute;bottom:0;inset-inline:0;padding:0 16px calc(var(--safe-bottom) + 10px)}
+.qmeta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);padding:8px 4px}
+.ctrl-dock{height:60px;border-radius:99px;display:flex;align-items:center;justify-content:space-around;padding-inline:6px}
+.ctrl-dock .ib{color:var(--t1)}
+/* tasbeeh */
+.beads{width:240px;height:240px;border-radius:50%;margin:24px auto 0;display:grid;place-items:center;position:relative;cursor:pointer;user-select:none;transition:transform 140ms var(--e-press)}
+.beads:active{transform:scale(.97)}
+/* widgets */
+.home{position:relative;width:390px;height:844px;border-radius:44px;overflow:hidden;background:var(--wall);box-shadow:0 0 0 10px #1C1C20,0 30px 80px rgba(0,0,0,0.5);padding:56px 16px 0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:min-content;gap:16px}
+[data-theme="light"] .home{box-shadow:0 0 0 10px #D9D9DE,0 30px 70px rgba(15,23,42,0.18)}
+.wg{border-radius:24px;padding:16px;background:rgba(20,20,24,0.62);box-shadow:inset 0 1px 0 rgba(255,255,255,0.18),0 10px 30px rgba(0,0,0,0.30);color:#fff;position:relative}
+.wg::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(180deg,rgba(255,255,255,0.30),rgba(255,255,255,0.06));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+[data-theme="light"] .wg{background:rgba(255,255,255,0.70);color:#0A0A0D;box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(15,23,42,0.12)}
+[data-theme="light"] .wg::before{background:linear-gradient(180deg,#fff,rgba(15,23,42,0.08))}
+.wg.w4{grid-column:span 2}.wg .wc{font-size:12px;font-weight:500;opacity:.86}
+.wg .q{font-family:var(--quran);font-size:20px;line-height:1.9;margin-top:6px}
+.toast{position:absolute;z-index:60;top:calc(var(--safe-top) + 8px);inset-inline:16px;min-height:64px;border-radius:22px;background:var(--z5);box-shadow:0 16px 40px rgba(0,0,0,0.5);display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px;border:1px solid var(--div-strong)}
+[data-theme="light"] .toast{box-shadow:0 14px 36px rgba(15,23,42,0.14)}
+.empty{display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 24px}
+.halo{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent-soft-b);color:var(--accent-text)}.halo svg{width:48px;height:48px}
+[data-motion="reduce"] *{animation:none!important;transition-duration:120ms!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:120ms!important}}
+@media (hover:hover){.row:hover{background:rgba(127,127,127,0.06)}}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="today" viewBox="0 0 24 24"><circle class="f" cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="mushaf" viewBox="0 0 24 24"><path class="f" d="M4 5.5C6.5 4.2 9.3 4.2 12 6c2.7-1.8 5.5-1.8 8-.5V19c-2.5-1.2-5.3-1.2-8 .6-2.7-1.8-5.5-1.8-8-.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6v13.6" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="mosque" viewBox="0 0 24 24"><path class="f" d="M6 20v-7a6 6 0 0 1 12 0v7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 7V4M10.5 4.5h3M3.5 20h17M3.5 20v-8M20.5 20v-8M10 20v-3a2 2 0 0 1 4 0v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="beads" viewBox="0 0 24 24"><circle class="f" cx="12" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle class="f" cx="6.5" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle class="f" cx="17.5" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle class="f" cx="8" cy="15.5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle class="f" cx="16" cy="15.5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 17.5v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="radio" viewBox="0 0 24 24"><path class="f" d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-1.5v-6H20M4 13v5a2 2 0 0 0 2 2h1.5v-6H4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M6 18l1.6-1.6M16.4 7.6 18 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="chl" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="chr" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="chd" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><rect x="7" y="5.5" width="3.5" height="13" rx="1" fill="currentColor"/><rect x="13.5" y="5.5" width="3.5" height="13" rx="1" fill="currentColor"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 1.5H5zM10 20h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="spk" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5.5 12.5 4 4 9-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M17 4l3 3-3 3M20 7H8a4 4 0 0 0-4 4M7 20l-3-3 3-3M4 17h12a4 4 0 0 0 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="eyeoff" viewBox="0 0 24 24"><path d="M4 4l16 16M10 6.3A9.7 9.7 0 0 1 12 6c5 0 8.5 6 8.5 6a15 15 0 0 1-2.6 3.3M6.4 8A14.6 14.6 0 0 0 3.5 12S7 18 12 18a8.5 8.5 0 0 0 3.4-.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="sunrise" viewBox="0 0 24 24"><path d="M5 17a7 7 0 0 1 14 0M3 20h18M12 4v4M9.5 6.5 12 4l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4c0 5.3-7.5 9.7-7.5 9.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="widget" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="4" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="13" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="aa" viewBox="0 0 24 24"><path d="M5 7V5.5h14V7M12 5.5v13M9 18.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
+</defs></svg>
+<header class="page-head"><div><h1>سَكينة — معاينة الواجهة</h1><p>مصحف · ورد · مواقيت وأذان · أذكار · راديو · ويدجتس — أندرويد <bdi dir="ltr">390×844</bdi></p></div>
+<div class="ctrls"><span class="cl">المظهر</span><div class="seg" data-seg="theme" style="width:150px"><span class="seg-i"></span><button aria-selected="true" data-v="dark">داكن</button><button aria-selected="false" data-v="light">فاتح</button></div>
+<span class="cl">الأداء</span><div class="seg" data-seg="tier" style="width:220px"><span class="seg-i"></span><button aria-selected="false" data-v="high">فائق</button><button aria-selected="true" data-v="balanced">متوازن</button><button aria-selected="false" data-v="lite">خفيف</button></div>
+<span class="cl">الحركة</span><div class="seg" data-seg="motion" style="width:150px"><span class="seg-i"></span><button aria-selected="true" data-v="full">كاملة</button><button aria-selected="false" data-v="reduce">مخفّضة</button></div></div></header><main class="gallery"><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav"><div class="nav-row"><span></span><span></span><div style="display:flex"><button class="ib" aria-label="بحث في القرآن"><svg><use href="#search"/></svg></button><button class="ib" aria-label="الإعدادات"><svg><use href="#gear"/></svg></button></div></div></div>
+<div class="scroll">
+ <div class="large"><div class="eyebrow">الأربعاء <bdi dir="ltr">30</bdi> ديسمبر · <bdi dir="ltr">10</bdi> رجب <bdi dir="ltr">1448</bdi></div><h2>اليوم</h2></div>
+ <div class="hero rim" style="margin:16px 16px 0">
+  <div style="display:flex;justify-content:space-between;align-items:center"><span class="ft" style="color:var(--t3)">الصلاة القادمة</span><span class="pill neu"><svg width="12" height="12"><use href="#pin"/></svg>طنطا</span></div>
+  <div style="display:flex;align-items:baseline;gap:10px;margin-top:4px"><span class="t2x">العصر</span><span class="sub"><bdi dir="ltr">14:47</bdi></span></div>
+  <div class="disp" style="margin-top:6px" aria-label="باقي ساعة و20 دقيقة"><bdi dir="ltr">01:20:14</bdi></div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:16px;text-align:center">
+   <div><div class="cp">الفجر</div><div class="ft"><bdi dir="ltr">05:18</bdi></div></div>
+   <div><div class="cp">الظهر</div><div class="ft"><bdi dir="ltr">11:58</bdi></div></div>
+   <div style="background:var(--accent-soft);border-radius:10px;box-shadow:inset 0 0 0 1px var(--accent-soft-b);padding:2px 0"><div class="cp" style="color:var(--accent-text)">العصر</div><div class="ft" style="color:var(--t1);font-weight:600"><bdi dir="ltr">14:47</bdi></div></div>
+   <div><div class="cp">المغرب</div><div class="ft"><bdi dir="ltr">17:07</bdi></div></div>
+   <div><div class="cp">العشاء</div><div class="ft"><bdi dir="ltr">18:29</bdi></div></div>
+  </div>
+ </div>
+ <div class="sec"><h3>وِردي اليوم</h3><button class="ghost">الختمات</button></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-inline:16px">
+  <div class="card rim" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+   <div class="cp">ورد القراءة</div><div class="ring" style="width:64px;height:64px"><svg viewBox="0 0 64 64"><circle cx="32.0" cy="32.0" r="28.5" fill="none" stroke="var(--track)" stroke-width="7"/><circle cx="32.0" cy="32.0" r="28.5" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-dasharray="179.1" stroke-dashoffset="71.6"/></svg><div class="lb"><span class="hd"><bdi dir="ltr">3/5</bdi></span></div></div>
+   <div class="ft">صفحات · ختمة رمضان</div><button class="btn so cm">أكمل القراءة</button></div>
+  <div class="card rim" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+   <div class="cp">ورد الحفظ</div><div class="ring" style="width:64px;height:64px"><svg viewBox="0 0 64 64"><circle cx="32.0" cy="32.0" r="28.5" fill="none" stroke="var(--track)" stroke-width="7"/><circle cx="32.0" cy="32.0" r="28.5" fill="none" stroke="#40C8E0" stroke-width="7" stroke-linecap="round" stroke-dasharray="179.1" stroke-dashoffset="134.3"/></svg><div class="lb"><span class="hd"><bdi dir="ltr">1/4</bdi></span></div></div>
+   <div class="ft">آيات · سورة الملك</div><button class="btn so cm">ابدأ التسميع</button></div>
+ </div>
+ <div class="sec"><h3>آية اليوم</h3></div>
+ <div class="card rim" style="margin-inline:16px;padding:16px 20px">
+  <div style="font-family:var(--quran);font-size:22px;line-height:2">أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ</div>
+  <div class="cp" style="margin-top:4px">الرعد · آية <bdi dir="ltr">28</bdi></div>
+ </div>
+ <div class="card rim" style="margin:12px 16px 0;height:72px;opacity:.9"></div>
+</div>
+<nav class="tabbar z3 rim" aria-label="الأقسام" data-tabs><span class="tab-i" style="transform:translateX(0%)"></span><button class="tab" aria-current="page"><svg><use href="#today"/></svg>اليوم</button><button class="tab"><svg><use href="#mushaf"/></svg>المصحف</button><button class="tab"><svg><use href="#mosque"/></svg>الصلاة</button><button class="tab"><svg><use href="#beads"/></svg>الأذكار</button><button class="tab"><svg><use href="#radio"/></svg>الاستماع</button></nav><div class="gesture"></div></div><div class="cap"><b>S01 · اليوم</b> — العدّ التنازلي للصلاة الجاية هو أكتر حاجة باينة، وتحته مواعيد اليوم كلها. بعدها ورد القراءة وورد الحفظ وآية اليوم. التبويبات تحت بتشتغل.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav"><div class="nav-row"><span></span><span></span><div style="display:flex"><button class="ib" aria-label="بحث"><svg><use href="#search"/></svg></button><button class="ib" aria-label="العلامات"><svg><use href="#bookmark"/></svg></button></div></div></div>
+<div class="scroll">
+ <div class="large"><h2>المصحف</h2></div>
+ <div class="hero rim" style="margin:16px 16px 0;display:flex;gap:16px;align-items:center">
+  <div style="flex:1;min-width:0"><div class="ft" style="color:var(--t3)">تابع القراءة</div><div class="hd">سورة الكهف</div><div class="sub">صفحة <bdi dir="ltr">296</bdi> · الجزء <bdi dir="ltr">15</bdi></div></div>
+  <button class="btn pr rg">افتح</button></div>
+ <div class="pad" style="margin-top:16px"><div class="seg" data-seg="idx" role="tablist"><span class="seg-i"></span><button role="tab" aria-selected="true" data-v="s">السور</button><button role="tab" aria-selected="false" data-v="j">الأجزاء</button><button role="tab" aria-selected="false" data-v="k">الختمات</button></div></div>
+ <div class="sec"><h3><bdi dir="ltr">114</bdi> سورة</h3></div>
+ <div class="card group rim"><div class="row two"><span class="bd b-gold" style="font-size:13px;font-weight:600;font-family:Inter"><bdi dir="ltr">1</bdi></span><div class="g"><div class="tt">الفاتحة</div><div class="ss">مكية · <bdi dir="ltr">7</bdi> آية</div></div><span class="cp">ص <bdi dir="ltr">1</bdi></span></div><div class="row two"><span class="bd b-gold" style="font-size:13px;font-weight:600;font-family:Inter"><bdi dir="ltr">2</bdi></span><div class="g"><div class="tt">البقرة</div><div class="ss">مدنية · <bdi dir="ltr">286</bdi> آية</div></div><span class="cp">ص <bdi dir="ltr">2</bdi></span></div><div class="row two"><span class="bd b-gold" style="font-size:13px;font-weight:600;font-family:Inter"><bdi dir="ltr">3</bdi></span><div class="g"><div class="tt">آل عمران</div><div class="ss">مدنية · <bdi dir="ltr">200</bdi> آية</div></div><span class="cp">ص <bdi dir="ltr">50</bdi></span></div><div class="row two"><span class="bd b-gold" style="font-size:13px;font-weight:600;font-family:Inter"><bdi dir="ltr">4</bdi></span><div class="g"><div class="tt">النساء</div><div class="ss">مدنية · <bdi dir="ltr">176</bdi> آية</div></div><span class="cp">ص <bdi dir="ltr">77</bdi></span></div><div class="row two"><span class="bd b-gold" style="font-size:13px;font-weight:600;font-family:Inter"><bdi dir="ltr">5</bdi></span><div class="g"><div class="tt">المائدة</div><div class="ss">مدنية · <bdi dir="ltr">120</bdi> آية</div></div><span class="cp">ص <bdi dir="ltr">106</bdi></span></div></div>
+</div>
+<nav class="tabbar z3 rim" aria-label="الأقسام"><span class="tab-i" style="transform:translateX(-100%)"></span><button class="tab"><svg><use href="#today"/></svg>اليوم</button><button class="tab" aria-current="page"><svg><use href="#mushaf"/></svg>المصحف</button><button class="tab"><svg><use href="#mosque"/></svg>الصلاة</button><button class="tab"><svg><use href="#beads"/></svg>الأذكار</button><button class="tab"><svg><use href="#radio"/></svg>الاستماع</button></nav><div class="gesture"></div></div><div class="cap"><b>S02 · المصحف</b> — فوق «تابع القراءة» من آخر مكان وقفت فيه. تحتها تختار تعرض السور أو الأجزاء أو الختمات. رقم السورة جوه مربع صغير، وعدد الآيات مكتوب في سطر لوحده.</div></section><section class="fw"><div class="phone" data-reader><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="mushaf" data-page="night" id="mushaf1">
+ <div class="qpage">
+  <div class="sura-band">سُورَةُ ٱلْفَاتِحَةِ</div>
+  <div class="basm">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ <span class="am">﴿١﴾</span></div>
+  <div class="qtext"><span>ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ</span><span class="am">﴿٢﴾</span> <span>ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</span><span class="am">﴿٣﴾</span> <span>مَٰلِكِ يَوۡمِ ٱلدِّينِ</span><span class="am">﴿٤﴾</span> <span class="hl">إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ</span><span class="am">﴿٥﴾</span> <span>ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ</span><span class="am">﴿٦﴾</span> <span>صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ</span><span class="am">﴿٧﴾</span></div>
+ </div>
+ <div class="qmeta" style="position:absolute;bottom:calc(var(--safe-bottom) + 84px);inset-inline:16px"><span>الجزء <bdi dir="ltr">1</bdi></span><span>صفحة <bdi dir="ltr">1</bdi></span><span>الحزب <bdi dir="ltr">1</bdi></span></div>
+</div>
+<div class="nav reader-chrome" data-chrome><div class="nav-bg z3" style="opacity:1"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title" style="opacity:1">الفاتحة</span><button class="ib" aria-label="إضافة علامة"><svg><use href="#bookmark"/></svg></button></div></div>
+<div class="qfoot reader-chrome" data-chrome>
+ <div class="ctrl-dock z3 rim">
+  <button class="ib" aria-label="شكل الصفحة" data-pagecycle><svg><use href="#moon"/></svg></button>
+  <button class="ib" aria-label="حجم الخط"><svg><use href="#aa"/></svg></button>
+  <button class="play" aria-label="تشغيل التلاوة"><svg><use href="#play"/></svg></button>
+  <button class="ib" aria-label="تكرار"><svg><use href="#repeat"/></svg></button>
+  <button class="ib" aria-label="وضع الحفظ"><svg><use href="#eyeoff"/></svg></button>
+ </div>
+</div><div class="gesture"></div></div><div class="cap"><b>S03 · قراءة المصحف (شاشة كاملة)</b> — الدوسة على الصفحة بتخفي الأدوات أو تظهرها. زرار القمر بيبدّل شكل الصفحة: ليلي، ورقي، أبيض. رقم الآية جزء من السطر نفسه، فمستحيل يغطّي الكلام.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="mushaf" data-page="paper">
+ <div class="qpage" style="padding-top:88px">
+  <div class="sura-band">سُورَةُ ٱلْمُلْكِ</div>
+  <div class="qtext"><span>تَبَٰرَكَ ٱلَّذِي بِيَدِهِ ٱلۡمُلۡكُ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ</span><span class="am">﴿١﴾</span> <span>ٱلَّذِي خَلَقَ ٱلۡمَوۡتَ وَٱلۡحَيَوٰةَ لِيَبۡلُوَكُمۡ أَيُّكُمۡ أَحۡسَنُ عَمَلٗاۚ</span><span class="am">﴿٢﴾</span> <span class="hide-ink">ٱلَّذِي خَلَقَ سَبۡعَ سَمَٰوَٰتٖ طِبَاقٗاۖ مَّا تَرَىٰ فِي خَلۡقِ ٱلرَّحۡمَٰنِ مِن تَفَٰوُتٖ</span><span class="am">﴿٣﴾</span> <span class="hide-ink">ثُمَّ ٱرۡجِعِ ٱلۡبَصَرَ كَرَّتَيۡنِ يَنقَلِبۡ إِلَيۡكَ ٱلۡبَصَرُ</span><span class="am">﴿٤﴾</span></div>
+ </div>
+</div>
+<div class="nav"><div class="nav-bg z3" style="opacity:1"></div><div class="nav-row"><button class="ib" aria-label="خروج من وضع الحفظ" style="width:auto;padding-inline:12px;font-size:15px">إنهاء</button><span class="nt-title" style="opacity:1">تسميع · الملك</span><span class="pill acc" style="margin-inline-end:8px">آية <bdi dir="ltr">3/4</bdi></span></div></div>
+<div class="sheet" style="padding-top:12px">
+ <div style="display:flex;justify-content:space-between;align-items:center"><div><div class="hd">ورد الحفظ</div><div class="cp">آيات <bdi dir="ltr">1</bdi>–<bdi dir="ltr">4</bdi> · كرّر كل آية <bdi dir="ltr">5</bdi> مرات</div></div><div class="ring" style="width:48px;height:48px"><svg viewBox="0 0 48 48"><circle cx="24.0" cy="24.0" r="21.5" fill="none" stroke="var(--track)" stroke-width="5"/><circle cx="24.0" cy="24.0" r="21.5" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-dasharray="135.1" stroke-dashoffset="67.5"/></svg><div class="lb"><span class="cp" style="color:var(--t1)"><bdi dir="ltr">2/4</bdi></span></div></div></div>
+ <div class="chips" style="padding:0;margin-top:12px"><button class="chip" aria-pressed="true">إخفاء الآية</button><button class="chip" aria-pressed="false">أول كلمة بس</button><button class="chip" aria-pressed="false">الآية كاملة</button></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px"><button class="btn sc rg">محتاج مراجعة</button><button class="btn pr rg">حفظتها</button></div>
+</div><div class="gesture"></div></div><div class="cap"><b>S04 · وضع الحفظ</b> — الآيات اللي لسه ما سمّعتهاش بتتخفي. تقدر تكشف أول كلمة بس أو الآية كلها. تقيّم نفسك بزرار «حفظتها» أو «محتاج مراجعة»، والورد بيتحدّث علطول. الصفحة هنا ورقي.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div style="position:absolute;inset:0;transform:scale(.93) translateY(10px);border-radius:24px;overflow:hidden;background:var(--canvas)"><div class="large" style="padding-top:76px"><h2>المصحف</h2></div><div class="hero rim" style="margin:16px;height:110px"></div></div>
+<div class="scrim"></div>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="ختمة جديدة" style="top:120px">
+ <div class="grab"></div>
+ <div style="display:flex;justify-content:space-between;align-items:center;height:44px"><button class="ghost" style="color:var(--t2)">إلغاء</button><span class="hd">ختمة جديدة</span><button class="ghost">ابدأ</button></div>
+ <div style="margin-top:12px"><div class="seg" data-seg="kh" role="tablist"><span class="seg-i"></span><button role="tab" aria-selected="true" data-v="r">ختمة قراءة</button><button role="tab" aria-selected="false" data-v="h">ختمة حفظ</button></div></div>
+ <div class="cp" style="margin:20px 4px 8px">المدة</div>
+ <div class="chips" style="padding:0"><button class="chip" aria-pressed="false">أسبوع</button><button class="chip" aria-pressed="true">شهر</button><button class="chip" aria-pressed="false">شهرين</button><button class="chip" aria-pressed="false">مخصّص</button></div>
+ <div class="inner" style="margin-top:20px">
+  <div class="row ni"><div class="g tt">تبدأ من</div><span class="v">الفاتحة · ص <bdi dir="ltr">1</bdi></span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">تذكير الورد</div><span class="v"><bdi dir="ltr">21:00</bdi></span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">ورد بعد كل صلاة</div><button class="tg" role="switch" aria-checked="false" aria-label="ورد بعد كل صلاة"></button></div>
+ </div>
+ <div class="card rim" style="margin-top:16px;padding:16px;display:flex;gap:12px;align-items:center">
+  <span class="bd lg b-gold"><svg><use href="#target"/></svg></span>
+  <div><div class="hd">وردك اليومي: <bdi dir="ltr">20</bdi> صفحة</div><div class="ft">يعني جزء كل يوم تقريبًا، وتختم يوم <bdi dir="ltr">29</bdi> يناير</div></div>
+ </div>
+</div><div class="gesture"></div></div><div class="cap"><b>S05 · ختمة جديدة (لوحة من تحت)</b> — تختار ختمة قراءة أو حفظ وتحدد المدة، والتطبيق بيحسبلك الورد اليومي علطول. في ختمة الحفظ الورد بيتحسب بالآيات بدل الصفحات.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav"><div class="nav-row"><span></span><span></span><button class="ib" aria-label="إعدادات المواقيت"><svg><use href="#gear"/></svg></button></div></div>
+<div class="scroll">
+ <div class="large"><div class="eyebrow" style="display:flex;gap:4px;align-items:center"><svg width="12" height="12"><use href="#pin"/></svg>طنطا، الغربية · الهيئة المصرية العامة للمساحة</div><h2>الصلاة</h2></div>
+ <div class="hero rim" style="margin:16px 16px 0;display:flex;align-items:center;gap:16px">
+  <div class="ring" style="width:96px;height:96px"><svg viewBox="0 0 96 96"><circle cx="48.0" cy="48.0" r="44.0" fill="none" stroke="var(--track)" stroke-width="8"/><circle cx="48.0" cy="48.0" r="44.0" fill="none" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="105.1"/></svg><div class="lb"><div><div class="cp">باقي</div><div class="hd"><bdi dir="ltr">1:20</bdi></div></div></div></div>
+  <div><div class="ft" style="color:var(--t3)">الصلاة القادمة</div><div class="t2x">العصر</div><div class="sub">الأذان بصوت إسلام صبحي · تنبيه قبلها بـ <bdi dir="ltr">10</bdi> دقايق</div></div>
+ </div>
+ <div class="sec"><h3>مواعيد النهارده</h3><span class="cp">اتحدّثت من <bdi dir="ltr">5</bdi> دقايق</span></div>
+ <div class="card group rim"><div class="row" ><span class="bd b-gold"><svg><use href="#sunrise"/></svg></span><div class="g"><div class="tt" >الفجر</div><div class="ss">المعيقلي</div></div><span class="hd" style="font-weight:500"><bdi dir="ltr">05:18</bdi></span><button class="ib" aria-label="أذان الفجر" style="width:40px;color:var(--t2)"><svg style="width:20px"><use href="#spk"/></svg></button></div><div class="row" ><span class="bd b-gold"><svg><use href="#today"/></svg></span><div class="g"><div class="tt" >الشروق</div><div class="ss">تنبيه بس</div></div><span class="hd" style="font-weight:500"><bdi dir="ltr">06:48</bdi></span><button class="ib" aria-label="أذان الشروق" style="width:40px;color:var(--t2)"><svg style="width:20px"><use href="#bell"/></svg></button></div><div class="row" ><span class="bd b-gold"><svg><use href="#today"/></svg></span><div class="g"><div class="tt" >الظهر</div><div class="ss">عبد الباسط</div></div><span class="hd" style="font-weight:500"><bdi dir="ltr">11:58</bdi></span><button class="ib" aria-label="أذان الظهر" style="width:40px;color:var(--t2)"><svg style="width:20px"><use href="#spk"/></svg></button></div><div class="row" style="background:var(--accent-soft)"><span class="bd b-gold"><svg><use href="#today"/></svg></span><div class="g"><div class="tt" style="font-weight:600">العصر</div><div class="ss">إسلام صبحي</div></div><span class="hd" style="font-weight:600"><bdi dir="ltr">14:47</bdi></span><button class="ib" aria-label="أذان العصر" style="width:40px;color:var(--accent-text)"><svg style="width:20px"><use href="#spk"/></svg></button></div><div class="row" ><span class="bd b-gold"><svg><use href="#moon"/></svg></span><div class="g"><div class="tt" >المغرب</div><div class="ss">المعيقلي</div></div><span class="hd" style="font-weight:500"><bdi dir="ltr">17:07</bdi></span><button class="ib" aria-label="أذان المغرب" style="width:40px;color:var(--t2)"><svg style="width:20px"><use href="#spk"/></svg></button></div><div class="row" ><span class="bd b-gold"><svg><use href="#moon"/></svg></span><div class="g"><div class="tt" >العشاء</div><div class="ss">عبد الباسط</div></div><span class="hd" style="font-weight:500"><bdi dir="ltr">18:29</bdi></span><button class="ib" aria-label="أذان العشاء" style="width:40px;color:var(--t2)"><svg style="width:20px"><use href="#spk"/></svg></button></div></div>
+ <div class="sec"><h3>الصلاة على النبي ﷺ</h3></div>
+ <div class="card group rim"><div class="row"><span class="bd b-em"><svg><use href="#heart"/></svg></span><div class="g"><div class="tt">تذكير الصلاة على النبي</div><div class="ss">كل <bdi dir="ltr">30</bdi> دقيقة · صوت «اللهم صلّ وسلّم»</div></div><button class="tg" role="switch" aria-checked="true" aria-label="تذكير الصلاة على النبي"></button></div></div>
+</div>
+<nav class="tabbar z3 rim" aria-label="الأقسام"><span class="tab-i" style="transform:translateX(-200%)"></span><button class="tab"><svg><use href="#today"/></svg>اليوم</button><button class="tab"><svg><use href="#mushaf"/></svg>المصحف</button><button class="tab" aria-current="page"><svg><use href="#mosque"/></svg>الصلاة</button><button class="tab"><svg><use href="#beads"/></svg>الأذكار</button><button class="tab"><svg><use href="#radio"/></svg>الاستماع</button></nav><div class="gesture"></div></div><div class="cap"><b>S06 · الصلاة</b> — المواعيد بتتحسب من موقعك. كل صلاة جنبها أيقونة صوت بتوديك لإعدادات أذانها. تذكير الصلاة على النبي ﷺ موجود هنا كمان.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav inline"><div class="nav-bg z3"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title">أذان العصر</span><span style="width:44px"></span></div></div>
+<div class="scroll nt" style="padding-top:calc(var(--safe-top) + 44px)">
+ <div class="pad" style="margin-top:16px"><div class="seg" data-seg="amode" role="tablist"><span class="seg-i"></span><button role="tab" aria-selected="true" data-v="a">أذان كامل</button><button role="tab" aria-selected="false" data-v="s">تنبيه</button><button role="tab" aria-selected="false" data-v="m">صامت</button></div></div>
+ <div class="sec"><h3>صوت المؤذن</h3><span class="cp" style="display:flex;gap:6px;align-items:center"><span class="eq"><i></i><i></i><i></i></span>بتسمع دلوقتي</span></div>
+ <div class="card group rim"><div class="row two" style="background:var(--accent-soft)"><button class="ib" aria-label="معاينة إسلام صبحي" style="width:40px;height:40px;background:var(--z1);color:var(--accent-text)"><svg style="width:18px"><use href="#pause"/></svg></button><div class="g"><div class="tt" style="font-weight:600">إسلام صبحي</div><div class="ss">مُحمّل · <bdi dir='ltr'>1.8 MB</bdi></div></div><svg style="width:18px;height:18px;color:var(--accent-text)"><use href="#check"/></svg></div><div class="row two" ><button class="ib" aria-label="معاينة ماهر المعيقلي" style="width:40px;height:40px;background:var(--z1);color:var(--t1)"><svg style="width:18px"><use href="#play"/></svg></button><div class="g"><div class="tt" >ماهر المعيقلي</div><div class="ss">مُحمّل · <bdi dir='ltr'>2.1 MB</bdi></div></div></div><div class="row two" ><button class="ib" aria-label="معاينة عبد الباسط عبد الصمد" style="width:40px;height:40px;background:var(--z1);color:var(--t1)"><svg style="width:18px"><use href="#play"/></svg></button><div class="g"><div class="tt" >عبد الباسط عبد الصمد</div><div class="ss">مُحمّل · <bdi dir='ltr'>2.6 MB</bdi></div></div></div><div class="row two" ><button class="ib" aria-label="معاينة أذان الحرم المكي" style="width:40px;height:40px;background:var(--z1);color:var(--t1)"><svg style="width:18px"><use href="#play"/></svg></button><div class="g"><div class="tt" >أذان الحرم المكي</div><div class="ss">للتحميل · <bdi dir='ltr'>2.4 MB</bdi></div></div></div><div class="row two" ><button class="ib" aria-label="معاينة صوتي: أذان المسجد" style="width:40px;height:40px;background:var(--z1);color:var(--t1)"><svg style="width:18px"><use href="#play"/></svg></button><div class="g"><div class="tt" >صوتي: أذان المسجد</div><div class="ss">من ملفاتك · <bdi dir='ltr'>0.9 MB</bdi></div></div></div></div>
+ <div class="pad" style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px"><button class="btn sc rg"><svg><use href="#upload"/></svg>أضف صوت</button><button class="btn sc rg"><svg><use href="#search"/></svg>تصفّح المكتبة</button></div>
+ <div class="sec"><h3>التنبيه</h3></div>
+ <div class="card group rim">
+  <div class="row ni"><div class="g tt">تنبيه قبل الأذان</div><span class="v"><bdi dir="ltr">10</bdi> دقايق</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">مستوى الصوت</div><div style="width:120px" class="bar"><i style="width:70%"></i></div></div>
+  <div class="row ni"><div class="g tt">اهتزاز مع الأذان</div><button class="tg" role="switch" aria-checked="true" aria-label="اهتزاز"></button></div>
+  <div class="row ni"><div class="g tt">دعاء بعد الأذان</div><button class="tg" role="switch" aria-checked="true" aria-label="دعاء بعد الأذان"></button></div>
+ </div>
+ <div class="cp" style="padding:8px 16px;font-weight:400">التنبيه بيظهر على الشاشة قبل الأذان بالمدة اللي اخترتها، والأذان بيتقفل من الإشعار نفسه.</div>
+</div><div class="gesture"></div></div><div class="cap"><b>S07 · أذان صلاة معينة</b> — تختار صوت المؤذن من المكتبة، والدوسة على زرار التشغيل بتسمّعهولك قبل ما تختار. تقدر تضيف صوت من ملفاتك. وكل صلاة ليها إعداداتها لوحدها.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav"><div class="nav-row"><span></span><span></span><div style="display:flex"><button class="ib" aria-label="بحث في الأذكار"><svg><use href="#search"/></svg></button><button class="ib" aria-label="تذكير الأذكار"><svg><use href="#bell"/></svg></button></div></div></div>
+<div class="scroll">
+ <div class="large"><h2>الأذكار</h2></div>
+ <div class="hero rim" style="margin:16px 16px 0;display:flex;align-items:center;gap:16px">
+  <div style="flex:1"><div class="ft" style="color:var(--t3)">المسبحة</div><div class="hd">سبحان الله وبحمده</div><div class="sub">النهارده <bdi dir="ltr">245</bdi> تسبيحة</div></div>
+  <button class="btn pr rg">سبّح</button></div>
+ <div class="sec"><h3>مكتبة الأذكار</h3></div>
+ <div class="card group rim"><div class="row two"><span class="bd b-gold"><svg><use href="#sunrise"/></svg></span><div class="g"><div class="tt">أذكار الصباح</div><div class="ss"><bdi dir='ltr'>24</bdi> ذكر</div></div><span class="pill acc"><bdi dir="ltr">12/24</bdi></span></div><div class="row two"><span class="bd b-ind"><svg><use href="#moon"/></svg></span><div class="g"><div class="tt">أذكار المساء</div><div class="ss"><bdi dir='ltr'>24</bdi> ذكر</div></div><span class="pill acc"><bdi dir="ltr">0/24</bdi></span></div><div class="row two"><span class="bd b-em"><svg><use href="#mosque"/></svg></span><div class="g"><div class="tt">أذكار بعد الصلاة</div><div class="ss"><bdi dir='ltr'>11</bdi> ذكر</div></div><svg class="chev"><use href="#chl"/></svg></div><div class="row two"><span class="bd b-sil"><svg><use href="#moon"/></svg></span><div class="g"><div class="tt">أذكار النوم</div><div class="ss"><bdi dir='ltr'>15</bdi> ذكر</div></div><svg class="chev"><use href="#chl"/></svg></div><div class="row two"><span class="bd b-cor"><svg><use href="#heart"/></svg></span><div class="g"><div class="tt">أدعية من القرآن</div><div class="ss"><bdi dir='ltr'>40</bdi> دعاء</div></div><svg class="chev"><use href="#chl"/></svg></div></div>
+ <div class="sec"><h3>تذكير بالذكر</h3><button class="ghost">تعديل</button></div>
+ <div class="card group rim"><div class="row two"><span class="bd b-gold"><svg><use href="#bell"/></svg></span><div class="g"><div class="tt">لا إله إلا الله محمد رسول الله</div><div class="ss">كل ساعة · من <bdi dir="ltr">8:00</bdi> لـ <bdi dir="ltr">23:00</bdi></div></div><button class="tg" role="switch" aria-checked="true" aria-label="تذكير بالذكر"></button></div></div>
+</div>
+<nav class="tabbar z3 rim" aria-label="الأقسام"><span class="tab-i" style="transform:translateX(-300%)"></span><button class="tab"><svg><use href="#today"/></svg>اليوم</button><button class="tab"><svg><use href="#mushaf"/></svg>المصحف</button><button class="tab"><svg><use href="#mosque"/></svg>الصلاة</button><button class="tab" aria-current="page"><svg><use href="#beads"/></svg>الأذكار</button><button class="tab"><svg><use href="#radio"/></svg>الاستماع</button></nav><div class="gesture"></div></div><div class="cap"><b>S08 · الأذكار</b> — فوق المسبحة، وتحتها المكتبة متقسمة أقسام، وأذكار الصباح موضّح جنبها وصلت لفين. وتحتهم التذكيرات اللي بتظهر على الشاشة.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav inline"><div class="nav-bg z3"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title">المسبحة</span><button class="ib" aria-label="تصفير العدّاد"><svg><use href="#repeat"/></svg></button></div></div>
+<div class="scroll nt" style="padding-top:calc(var(--safe-top) + 56px);text-align:center">
+ <div class="chips" style="justify-content:center;flex-wrap:wrap"><button class="chip" aria-pressed="true">سبحان الله</button><button class="chip" aria-pressed="false">الحمد لله</button><button class="chip" aria-pressed="false">الله أكبر</button><button class="chip" aria-pressed="false">أستغفر الله</button></div>
+ <div class="beads hero rim" id="tasbeeh" role="button" tabindex="0" aria-label="اضغط للتسبيح">
+  <div class="ring" style="position:absolute;inset:4px;width:232px;height:232px" id="bring" style="width:232px;height:232px"><svg viewBox="0 0 232 232"><circle cx="116.0" cy="116.0" r="111.0" fill="none" stroke="var(--track)" stroke-width="10"/><circle cx="116.0" cy="116.0" r="111.0" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round" stroke-dasharray="697.4" stroke-dashoffset="467.3"/></svg><div class="lb"></div></div>
+  <div style="position:relative"><div class="disp" style="font-size:64px" id="bcount"><bdi dir="ltr">33</bdi></div><div class="sub">من <bdi dir="ltr" id="btarget">100</bdi></div></div>
+ </div>
+ <div class="hd" style="margin-top:24px">سبحان الله</div>
+ <div class="ft">الدورة <bdi dir="ltr">1</bdi> · المجموع النهارده <bdi dir="ltr">245</bdi></div>
+ <div class="pad" style="margin-top:24px"><div class="seg" data-seg="btarget" role="tablist"><span class="seg-i"></span><button role="tab" aria-selected="false" data-v="33">33</button><button role="tab" aria-selected="true" data-v="100">100</button><button role="tab" aria-selected="false" data-v="1000">1000</button><button role="tab" aria-selected="false" data-v="x">مفتوح</button></div></div>
+</div><div class="gesture"></div></div><div class="cap"><b>S09 · المسبحة (شاشة كاملة)</b> — دوس على الدايرة عشان تسبّح وهتلاقي العدّاد بيزيد. مع كل تسبيحة فيه اهتزاز خفيف، ولما توصل للهدف بيطلع اهتزاز النجاح.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav inline"><div class="nav-bg z3"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title">التذكير بالذكر</span><span style="width:44px"></span></div></div>
+<div class="toast" role="status"><span class="bd b-gold" style="width:40px;height:40px;border-radius:12px"><svg><use href="#beads"/></svg></span><div style="flex:1"><div class="cp">سكينة · ذكر · دلوقتي</div><div style="font-size:15px;font-weight:600">لا إله إلا الله محمد رسول الله</div></div><button class="btn so cm">قلتها</button></div>
+<div class="scroll nt" style="padding-top:calc(var(--safe-top) + 120px)">
+ <div class="sec" style="margin-top:0"><h3>الأذكار اللي بتظهر</h3><button class="ghost"><svg width="16" height="16"><use href="#plus"/></svg>إضافة</button></div>
+ <div class="card group rim">
+  <div class="row"><div class="g tt">لا إله إلا الله محمد رسول الله</div><button class="tg" role="switch" aria-checked="true" aria-label="تفعيل"></button></div>
+  <div class="row"><div class="g tt">سبحان الله وبحمده سبحان الله العظيم</div><button class="tg" role="switch" aria-checked="true" aria-label="تفعيل"></button></div>
+  <div class="row"><div class="g tt">اللهم صلّ وسلّم على سيدنا محمد</div><button class="tg" role="switch" aria-checked="true" aria-label="تفعيل"></button></div>
+  <div class="row"><div class="g tt">أستغفر الله وأتوب إليه</div><button class="tg" role="switch" aria-checked="false" aria-label="تفعيل"></button></div>
+ </div>
+ <div class="sec"><h3>كل قد إيه؟</h3></div>
+ <div class="chips"><button class="chip" aria-pressed="false">15 د</button><button class="chip" aria-pressed="false">30 د</button><button class="chip" aria-pressed="true">ساعة</button><button class="chip" aria-pressed="false">ساعتين</button><button class="chip" aria-pressed="false">مخصّص</button></div>
+ <div class="card group rim" style="margin-top:12px">
+  <div class="row ni"><div class="g tt">الوقت المسموح</div><span class="v"><bdi dir="ltr">08:00</bdi> – <bdi dir="ltr">23:00</bdi></span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">الصوت</div><span class="v">«اللهم صلّ وسلّم» بصوت هادي</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">مستوى الصوت</div><div style="width:110px" class="bar"><i style="width:45%"></i></div></div>
+  <div class="row ni"><div class="g tt">ما يظهرش وقت الأذان</div><button class="tg" role="switch" aria-checked="true" aria-label="إيقاف وقت الأذان"></button></div>
+ </div>
+</div><div class="gesture"></div></div><div class="cap"><b>S10 · التذكير بالذكر</b> — فوق شكل الإشعار وهو ظاهر على الشاشة. تحته بتختار الأذكار اللي تظهر، وكل قد إيه، والساعات المسموح فيها، والصوت ومستواه، وتمنعه يطلع وقت الأذان.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav"><div class="nav-row"><span></span><span></span><button class="ib" aria-label="بحث عن قارئ"><svg><use href="#search"/></svg></button></div></div>
+<div class="scroll" style="padding-bottom:180px">
+ <div class="large"><h2>الاستماع</h2></div>
+ <div class="sec"><h3>الراديو · مباشر</h3></div>
+ <div class="card group rim">
+  <div class="row two" style="background:var(--accent-soft)"><span class="bd lg b-gold"><svg><use href="#radio"/></svg></span><div class="g"><div class="tt" style="font-weight:600">إذاعة القرآن الكريم من القاهرة</div><div class="ss" style="display:flex;gap:6px;align-items:center"><span class="eq"><i></i><i></i><i></i></span>شغّالة دلوقتي</div></div><button class="play" aria-label="إيقاف"><svg><use href="#pause"/></svg></button></div>
+  <div class="row two"><span class="bd lg b-em"><svg><use href="#radio"/></svg></span><div class="g"><div class="tt">إذاعة الشيخ مشاري راشد العفاسي</div><div class="ss">مباشر · ٢٤ ساعة</div></div><button class="ib" aria-label="تشغيل" style="width:40px;height:40px;background:var(--z1)"><svg style="width:18px"><use href="#play"/></svg></button></div>
+ </div>
+ <div class="sec"><h3>تلاوات</h3><button class="ghost">كل القرّاء</button></div>
+ <div class="card group rim">
+  <div class="row"><span class="avatar" style="width:40px;height:40px">م</span><div class="g"><div class="tt">ماهر المعيقلي</div><div class="ss">المصحف كامل · مُحمّل <bdi dir="ltr">12</bdi> سورة</div></div><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="avatar" style="width:40px;height:40px">ع</span><div class="g"><div class="tt">عبد الباسط عبد الصمد</div><div class="ss">مرتّل ومجوّد</div></div><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="avatar" style="width:40px;height:40px">إ</span><div class="g"><div class="tt">إسلام صبحي</div><div class="ss">مختارات</div></div><svg class="chev"><use href="#chl"/></svg></div>
+ </div>
+</div>
+<div class="mini z3 rim"><span class="bd b-gold" style="width:40px;height:40px;border-radius:12px"><svg><use href="#radio"/></svg></span><div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">إذاعة القرآن الكريم من القاهرة</div><div class="cp">مباشر</div></div><button class="play" aria-label="إيقاف" style="width:36px;height:36px"><svg><use href="#pause"/></svg></button></div>
+<nav class="tabbar z3 rim" aria-label="الأقسام"><span class="tab-i" style="transform:translateX(-400%)"></span><button class="tab"><svg><use href="#today"/></svg>اليوم</button><button class="tab"><svg><use href="#mushaf"/></svg>المصحف</button><button class="tab"><svg><use href="#mosque"/></svg>الصلاة</button><button class="tab"><svg><use href="#beads"/></svg>الأذكار</button><button class="tab" aria-current="page"><svg><use href="#radio"/></svg>الاستماع</button></nav><div class="gesture"></div></div><div class="cap"><b>S11 · الاستماع</b> — محطتين الراديو جاهزين، ودوسة واحدة بتشغّلهم. المشغّل الصغير بيفضل ظاهر فوق شريط التبويب في كل الشاشات، وتحتهم قرّاء التلاوات.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav inline"><div class="nav-bg z3"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title">ويدجت الآية</span><button class="ghost">تم</button></div></div>
+<div class="scroll nt" style="padding-top:calc(var(--safe-top) + 44px)">
+ <div style="margin:16px;border-radius:28px;padding:24px 16px;background:var(--wall)">
+  <div class="wg"><div class="wc">آية · تتغيّر كل <bdi dir="ltr">15</bdi> دقيقة</div><div class="q">وَٱصۡبِرۡ وَمَا صَبۡرُكَ إِلَّا بِٱللَّهِ</div><div class="wc" style="margin-top:4px">النحل · <bdi dir="ltr">127</bdi></div></div>
+ </div>
+ <div class="sec"><h3>تتغيّر الآية كل</h3></div>
+ <div class="chips" style="flex-wrap:wrap"><button class="chip" aria-pressed="true">15 د</button><button class="chip" aria-pressed="false">30 د</button><button class="chip" aria-pressed="false">ساعة</button><button class="chip" aria-pressed="false">ساعتين</button><button class="chip" aria-pressed="false">مخصّص</button></div>
+ <div class="sec"><h3>الآيات من</h3></div>
+ <div class="card group rim">
+  <div class="row ni"><div class="g tt">المصدر</div><span class="v">آيات السكينة والطمأنينة</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">تظهر بالترتيب</div><button class="tg" role="switch" aria-checked="false" aria-label="بالترتيب"></button></div>
+ </div>
+ <div class="sec"><h3>الشكل</h3></div>
+ <div class="card group rim">
+  <div class="row ni"><div class="g tt">الشفافية</div><div style="width:120px" class="bar"><i style="width:62%"></i></div></div>
+  <div class="row ni"><div class="g tt">حجم الخط</div><span class="v">متوسط</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row ni"><div class="g tt">المظهر</div><span class="v">حسب الجهاز</span><svg class="chev"><use href="#chl"/></svg></div>
+ </div>
+</div><div class="gesture"></div></div><div class="cap"><b>S12 · إعداد ويدجت الآية</b> — فوق معاينة للويدجت. تحتها بتختار كل قد إيه الآية تتغيّر (ربع ساعة، نص ساعة، ساعة، ساعتين، أو مدة تحددها — أقل مدة 15 دقيقة)، ومصدر الآيات، والشفافية، وحجم الخط.</div></section><section class="fw"><div class="phone" ><div class="orbs"></div><div class="status"><bdi dir="ltr">13:27</bdi><bdi dir="ltr">82%</bdi></div>
+<div class="nav inline"><div class="nav-bg z3"></div><div class="nav-row"><button class="ib" aria-label="رجوع"><svg><use href="#chr"/></svg></button><span class="nt-title">الإعدادات</span><span style="width:44px"></span></div></div>
+<div class="scroll nt" style="padding-top:calc(var(--safe-top) + 44px)">
+ <div class="sec"><h3>المصحف والورد</h3></div>
+ <div class="card group rim">
+  <div class="row"><span class="bd b-gold"><svg><use href="#mushaf"/></svg></span><div class="g tt">شكل صفحة المصحف</div><span class="v">ليلي</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="bd b-gold"><svg><use href="#aa"/></svg></span><div class="g tt">حجم خط المصحف</div><span class="v">كبير</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="bd b-gold"><svg><use href="#radio"/></svg></span><div class="g tt">القارئ الافتراضي</div><span class="v">المعيقلي</span><svg class="chev"><use href="#chl"/></svg></div>
+ </div>
+ <div class="sec"><h3>الصلاة</h3></div>
+ <div class="card group rim">
+  <div class="row"><span class="bd b-gold"><svg><use href="#pin"/></svg></span><div class="g tt">الموقع</div><span class="v">تلقائي · طنطا</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="bd b-gold"><svg><use href="#clock"/></svg></span><div class="g tt">طريقة الحساب</div><span class="v">الهيئة المصرية</span><svg class="chev"><use href="#chl"/></svg></div>
+ </div>
+ <div class="sec"><h3>المظهر والأداء</h3></div>
+ <div class="card group rim">
+  <div class="row"><span class="bd b-gold"><svg><use href="#moon"/></svg></span><div class="g tt">المظهر</div><span class="v">حسب الجهاز</span><svg class="chev"><use href="#chl"/></svg></div>
+  <div class="row"><span class="bd b-gold"><svg><use href="#widget"/></svg></span><div class="g tt">جودة المؤثرات</div><span class="v">تلقائي</span><svg class="chev"><use href="#chl"/></svg></div>
+ </div>
+ <div class="sec"><h3>البيانات</h3></div>
+ <div class="card group rim">
+  <div class="row"><span class="bd b-gold"><svg><use href="#upload"/></svg></span><div class="g tt">الأصوات والتلاوات المحمّلة</div><span class="v"><bdi dir="ltr">684 MB</bdi></span></div>
+ </div>
+ <div class="card group rim" style="margin-top:24px"><div class="row ni"><div class="g tt" style="color:var(--dest-t)">مسح تقدّم الختمات</div></div></div>
+</div><div class="gesture"></div></div><div class="cap"><b>S13 · الإعدادات</b> — مقسّمة مجموعات: المصحف والورد، والصلاة، والمظهر والأداء، والبيانات. والمسح معزول لوحده في الآخر.</div></section><section class="fw"><div class="home">
+ <div class="wg w4"><div class="wc" style="display:flex;justify-content:space-between"><span>آية</span><span>بتتغيّر كل <bdi dir="ltr">15</bdi> د</span></div><div class="q">فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا ﴿٥﴾ إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا ﴿٦﴾</div><div class="wc">الشرح</div></div>
+ <div class="wg"><div class="wc">العصر · طنطا</div><div style="font-family:Inter;font-size:30px;font-weight:700;margin-top:6px"><bdi dir="ltr">14:47</bdi></div><div class="wc" style="margin-top:4px">باقي <bdi dir="ltr">1:20</bdi></div></div>
+ <div class="wg"><div class="wc">وِردي</div><div style="display:flex;gap:10px;align-items:center;margin-top:8px"><div class="ring" style="width:52px;height:52px"><svg viewBox="0 0 52 52"><circle cx="26.0" cy="26.0" r="23.0" fill="none" stroke="var(--track)" stroke-width="6"/><circle cx="26.0" cy="26.0" r="23.0" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="57.8"/></svg><div class="lb"><span style="font-size:12px;font-weight:600"><bdi dir="ltr">3/5</bdi></span></div></div><div class="ring" style="width:52px;height:52px"><svg viewBox="0 0 52 52"><circle cx="26.0" cy="26.0" r="23.0" fill="none" stroke="var(--track)" stroke-width="6"/><circle cx="26.0" cy="26.0" r="23.0" fill="none" stroke="#40C8E0" stroke-width="6" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="108.4"/></svg><div class="lb"><span style="font-size:12px;font-weight:600"><bdi dir="ltr">1/4</bdi></span></div></div></div><div class="wc" style="margin-top:6px">قراءة · حفظ</div></div>
+ <div class="wg w4" style="display:flex;align-items:center;gap:12px"><div style="flex:1"><div class="wc">ذكر</div><div style="font-size:17px;font-weight:600;margin-top:4px">سبحان الله وبحمده، سبحان الله العظيم</div></div><div style="width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(212,175,55,0.9);color:#0A0A0C;font-family:Inter;font-weight:700"><bdi dir="ltr">33</bdi></div></div>
+ <div class="wg w4" style="display:grid;grid-template-columns:repeat(5,1fr);text-align:center;gap:4px"><div><div class="wc">الفجر</div><div style="font-family:Inter;font-weight:500;font-size:14px;color:inherit"><bdi dir="ltr">05:18</bdi></div></div><div><div class="wc">الظهر</div><div style="font-family:Inter;font-weight:500;font-size:14px;color:inherit"><bdi dir="ltr">11:58</bdi></div></div><div><div class="wc">العصر</div><div style="font-family:Inter;font-weight:700;font-size:14px;color:#E3C152"><bdi dir="ltr">14:47</bdi></div></div><div><div class="wc">المغرب</div><div style="font-family:Inter;font-weight:500;font-size:14px;color:inherit"><bdi dir="ltr">17:07</bdi></div></div><div><div class="wc">العشاء</div><div style="font-family:Inter;font-weight:500;font-size:14px;color:inherit"><bdi dir="ltr">18:29</bdi></div></div></div>
+</div><div class="cap"><b>W · ويدجتس الشاشة الرئيسية</b> — آية (4×2)، والصلاة الجاية (2×2)، والورد اليومي بحلقتين للقراءة والحفظ (2×2)، والذكر ومعاه زرار عدّ (4×1)، ومواقيت اليوم (4×1). كلها زجاج نصه شفاف وحوافه منوّرة، وبتغيّر شكلها لوحدها مع الداكن والفاتح.</div></section></main><script>(function(){const R=document.documentElement;
+function place(s){const b=[...s.querySelectorAll('button')];const i=Math.max(0,b.findIndex(x=>x.getAttribute('aria-selected')==='true'));const n=s.querySelector('.seg-i');const w=(s.clientWidth-6)/b.length;n.style.width=w+'px';n.style.insetInlineStart='3px';n.style.transform='translateX('+(-i*w)+'px)';}
+document.querySelectorAll('.seg').forEach(s=>{place(s);s.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;s.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));place(s);const k=s.dataset.seg,v=b.dataset.v;if(k==='theme')R.dataset.theme=v;if(k==='tier')R.dataset.tier=v;if(k==='motion')R.dataset.motion=v;if(k==='btarget'){target=v==='x'?0:+v;upd();}});});
+addEventListener('resize',()=>document.querySelectorAll('.seg').forEach(place));
+document.querySelectorAll('[data-tabs]').forEach(bar=>{const t=[...bar.querySelectorAll('.tab')],i0=bar.querySelector('.tab-i');t.forEach((x,i)=>x.addEventListener('click',()=>{t.forEach(y=>y.removeAttribute('aria-current'));x.setAttribute('aria-current','page');i0.style.transform='translateX('+(-i*100)+'%)';}));});
+document.querySelectorAll('.chips').forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;c.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));}));
+document.querySelectorAll('.tg').forEach(t=>t.addEventListener('click',()=>t.setAttribute('aria-checked',t.getAttribute('aria-checked')==='true'?'false':'true')));
+const rd=document.querySelector('[data-reader]');if(rd){const m=rd.querySelector('.mushaf');m.addEventListener('click',()=>rd.querySelectorAll('[data-chrome]').forEach(c=>{const h=c.style.opacity==='0';c.style.opacity=h?'1':'0';c.style.pointerEvents=h?'auto':'none';}));const pages=['night','paper','white'];rd.querySelector('[data-pagecycle]').addEventListener('click',e=>{e.stopPropagation();m.dataset.page=pages[(pages.indexOf(m.dataset.page)+1)%3];});}
+let count=33,target=100;const B=document.getElementById("tasbeeh"),C=document.getElementById('bcount'),T=document.getElementById('btarget'),RG=document.querySelector('#bring circle:last-child');
+function upd(){C.innerHTML='<bdi dir="ltr">'+count+'</bdi>';T.textContent=target||'∞';if(RG){const c=parseFloat(RG.getAttribute('stroke-dasharray'));const p=target?Math.min(count/target,1):(count%100)/100;RG.setAttribute('stroke-dashoffset',(c*(1-p)).toFixed(1));}}
+function tap(){count++;if(target&&count>target)count=1;upd();}
+B.addEventListener('click',tap);B.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tap();}});
+})();</script></body></html>

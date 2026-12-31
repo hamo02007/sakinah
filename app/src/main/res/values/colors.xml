@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#FF000000</color>
+    <color name="icon_bg_top">#FF0F2A26</color>
+    <color name="icon_bg_bottom">#FF07120F</color>
+    <color name="gold">#FFD4AF37</color>
+</resources>
